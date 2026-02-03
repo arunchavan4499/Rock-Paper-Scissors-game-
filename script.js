@@ -82,6 +82,25 @@ const playGame = (userChoice) => {
 }
 
 
+// Reset Game Function
+
+const resetGame = () => {
+    yourScore = 0;
+    computerScore = 0;
+    userScore.innerText = 'YOU :';
+    compScore.innerText = 'COMP :';
+    const resultP = result.querySelector('p');
+    resultP.innerHTML = 'Make your move!';
+    resultP.className = '';
+    console.log("Game Reset!");
+}
+
+// Reset button event listener
+
+const resetBtn = document.querySelector('#resetBtn');
+resetBtn.addEventListener('click', resetGame);
+
+
 // User choices
 
 choices.forEach(choice => {
