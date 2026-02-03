@@ -5,7 +5,7 @@ A simple and fun web-based implementation of the classic Rock Paper Scissors gam
 ## Features
 
 - **Interactive Gameplay**: Click on Rock, Paper, or Scissors to make your move
-- **AI Opponent**: Play against a computer that randomly selects its move
+- **Opponent computer**: computer that randomly selects its move
 - **Score Tracking**: Keep track of your score and the computer's score
 - **Real-time Results**: Get immediate feedback on who won each round
 - **Responsive Design**: Works smoothly on different screen sizes
